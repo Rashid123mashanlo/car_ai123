@@ -1,0 +1,14 @@
+{
+  "name": "car-ai",
+  "private": true,
+  "description": "AI Car Assistant — запуск из корня репозитория",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "preview": "npm run preview --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "install:frontend": "npm install --prefix frontend",
+    "install:backend": "pip install -r backend/requirements.txt",
+    "backend": "cd backend && flask --app app run"
+  }
+}
